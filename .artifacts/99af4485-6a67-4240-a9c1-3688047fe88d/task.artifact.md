@@ -1,0 +1,5 @@
+- [x] Update `screen2activity.kt`
+    - [x] Add imports for `CardView` and `Button`
+    - [x] Replace custom types with `CardView` and `Button` in `findViewById`
+    - [x] Move `setup` function out of `onCreate` and add `infix` keyword
+- [x] Verify build with `./gradlew :app:compileDebugKotlin`
